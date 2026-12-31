@@ -1,5 +1,5 @@
 import 'package:example/routing/router.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MenuScreen extends StatelessWidget {
   const MenuScreen({super.key});

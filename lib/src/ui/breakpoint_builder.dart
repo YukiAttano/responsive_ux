@@ -1,4 +1,4 @@
-import "package:flutter/material.dart";
+import "package:material_ui/material_ui.dart";
 import "../data/breakpoint.dart";
 
 typedef BpBuilder = Widget Function(BuildContext context, Breakpoint breakpoint, Widget? child);

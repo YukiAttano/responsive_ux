@@ -1,6 +1,6 @@
 import 'package:example/shared/screen.dart';
 import 'package:example/shared/window_size_extension.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:responsive_ux/responsive_ux.dart';
 
 class ListenerScreen extends StatefulWidget {

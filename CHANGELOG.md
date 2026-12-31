@@ -1,3 +1,9 @@
+## 1.1.0
+
+### CHANGE
+
+* Migrate to `material_ui` and `cupertino_ui`
+
 ## 1.0.5
 
 ### ADD
