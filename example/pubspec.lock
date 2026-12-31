@@ -211,7 +211,7 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "1.0.5"
+    version: "1.1.0"
   riverpod:
     dependency: transitive
     description:
@@ -299,4 +299,4 @@ packages:
     version: "14.3.0"
 sdks:
   dart: ">=3.13.0 <4.0.0"
-  flutter: ">=3.47.0"
+  flutter: ">=3.50.0"
